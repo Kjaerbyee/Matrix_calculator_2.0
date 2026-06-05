@@ -1,0 +1,354 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Segoe UI",Arial,sans-serif;
+    background:linear-gradient(
+        135deg,
+        #eef2ff,
+        #f8fafc
+    );
+    color:#1f2937;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:0 auto;
+}
+
+header{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+header h1{
+    font-size:2.5rem;
+    color:#1e3a8a;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#64748b;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    margin-bottom:20px;
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,.12);
+}
+
+.card h2{
+    margin-bottom:15px;
+}
+
+.sizes-container{
+    display:flex;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.size-block{
+    flex:1;
+}
+
+.size-block h3{
+    margin-bottom:10px;
+}
+
+input,
+select{
+    width:100%;
+    padding:12px;
+    border:1px solid #cbd5e1;
+    border-radius:12px;
+    margin-top:8px;
+    font-size:15px;
+}
+
+input:focus,
+select:focus{
+
+    outline:none;
+
+    border-color:#2563eb;
+
+    box-shadow:
+        0 0 0 4px rgba(
+            37,
+            99,
+            235,
+            .15
+        );
+}
+
+button{
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:12px 18px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.25s;
+
+    background:#2563eb;
+}
+
+button:hover{
+
+    transform:translateY(-1px);
+
+    background:#1d4ed8;
+}
+
+.buttons{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-top:15px;
+}
+
+#createMatricesBtn{
+    width:100%;
+}
+
+#calculateBtn{
+    background:#16a34a;
+}
+
+#calculateBtn:hover{
+    background:#15803d;
+}
+
+#randomBtn{
+    background:#7c3aed;
+}
+
+#randomBtn:hover{
+    background:#6d28d9;
+}
+
+#clearBtn{
+    background:#dc2626;
+}
+
+#clearBtn:hover{
+    background:#b91c1c;
+}
+
+.matrices-section{
+
+    display:flex;
+
+    gap:20px;
+}
+
+.matrix-card{
+
+    flex:1;
+
+    border:1px solid #e2e8f0;
+}
+
+.matrix-grid{
+
+    display:grid;
+
+    gap:6px;
+
+    padding:10px;
+
+    background:#f8fafc;
+
+    border-radius:12px;
+}
+
+.matrix-grid input{
+
+    width:65px;
+
+    text-align:center;
+
+    margin:0;
+
+    background:white;
+
+    transition:.2s;
+}
+
+.matrix-grid input:focus{
+
+    transform:scale(1.05);
+
+    border-color:#2563eb;
+}
+
+.result-grid{
+
+    display:grid;
+
+    gap:6px;
+}
+
+.result-cell{
+
+    background:
+        linear-gradient(
+            135deg,
+            #dcfce7,
+            #bbf7d0
+        );
+
+    border:1px solid #86efac;
+
+    color:#166534;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    font-weight:700;
+
+    text-align:center;
+
+    transition:.2s;
+}
+
+.result-cell:hover{
+    transform:scale(1.05);
+}
+
+.result-title{
+
+    font-size:18px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+    color:#166534;
+}
+
+.text-result{
+
+    background:#f8fafc;
+
+    border-left:5px solid #2563eb;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    line-height:1.8;
+
+    font-size:17px;
+
+    color:#1e293b;
+}
+
+.text-result h3{
+
+    color:#1d4ed8;
+
+    margin-bottom:10px;
+}
+
+#errorMessage{
+
+    margin-top:15px;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    background:#fee2e2;
+
+    color:#991b1b;
+
+    border:1px solid #fecaca;
+
+    font-weight:600;
+}
+
+#resultContainer{
+
+    min-height:70px;
+}
+
+.result-grid,
+.text-result{
+
+    animation:
+        fadeIn .3s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(10px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+@media(max-width:768px){
+
+    body{
+        padding:12px;
+    }
+
+    .sizes-container{
+        flex-direction:column;
+    }
+
+    .matrices-section{
+        flex-direction:column;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+
+    .matrix-grid input{
+        width:55px;
+    }
+
+    header h1{
+        font-size:2rem;
+    }
+}

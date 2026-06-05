@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Калькулятор матриц</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>Калькулятор матриц</h1>
+
+        <p class="subtitle">
+            Базовые операции и линейная алгебра
+        </p>
+
+    </header>
+
+    <section class="card">
+
+        <h2>Размеры матриц</h2>
+
+        <div class="sizes-container">
+
+            <div class="size-block">
+
+                <h3>Матрица A</h3>
+
+                <input type="number"
+                       id="rowsA"
+                       min="1"
+                       placeholder="Строки">
+
+                <input type="number"
+                       id="colsA"
+                       min="1"
+                       placeholder="Столбцы">
+
+            </div>
+
+            <div class="size-block">
+
+                <h3>Матрица B</h3>
+
+                <input type="number"
+                       id="rowsB"
+                       min="1"
+                       placeholder="Строки">
+
+                <input type="number"
+                       id="colsB"
+                       min="1"
+                       placeholder="Столбцы">
+
+            </div>
+
+        </div>
+
+        <button id="createMatricesBtn">
+            Создать матрицы
+        </button>
+
+    </section>
+
+    <section class="matrices-section">
+
+        <div class="card matrix-card">
+
+            <h2>Матрица A</h2>
+
+            <div id="matrixA"></div>
+
+        </div>
+
+        <div class="card matrix-card">
+
+            <h2>Матрица B</h2>
+
+            <div id="matrixB"></div>
+
+        </div>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Операции</h2>
+
+        <select id="operation">
+
+            <optgroup label="Базовые операции">
+
+                <option value="multiplyNumber">
+                    Умножение матрицы A на число
+                </option>
+
+                <option value="add">
+                    Сложение матриц
+                </option>
+
+                <option value="multiply">
+                    Умножение матриц
+                </option>
+
+                <option value="transposeA">
+                    Транспонирование матрицы A
+                </option>
+
+                <option value="transposeB">
+                    Транспонирование матрицы B
+                </option>
+
+            </optgroup>
+
+            <optgroup label="Продвинутые операции">
+
+                <option value="determinant">
+                    Определитель матрицы A
+                </option>
+
+                <option value="rank">
+                    Ранг матрицы A
+                </option>
+
+                <option value="inverse">
+                    Обратная матрица A
+                </option>
+
+                <option value="trace">
+                    След матрицы A
+                </option>
+
+                <option value="symmetric">
+                    Проверка симметричности
+                </option>
+
+                <option value="orthogonal">
+                    Проверка ортогональности
+                </option>
+
+                <option value="positiveDefinite">
+                    Проверка положительной определённости
+                </option>
+
+                <option value="spectral">
+                    Спектральный анализ
+                </option>
+
+            </optgroup>
+
+        </select>
+
+        <input type="number"
+               id="scalar"
+               step="0.01"
+               placeholder="Введите число">
+
+        <div class="buttons">
+
+            <button id="calculateBtn">
+                Вычислить
+            </button>
+
+            <button id="randomBtn">
+                Случайные значения
+            </button>
+
+            <button id="clearBtn">
+                Очистить
+            </button>
+
+        </div>
+
+        <div id="errorMessage"></div>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Результат</h2>
+
+        <div class="result-title">
+            Результирующая информация
+        </div>
+
+        <div id="resultContainer"></div>
+
+    </section>
+
+</div>
+
+<!-- MathJS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/14.7.0/math.min.js"></script>
+
+<!-- NumericJS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/numeric/1.2.6/numeric.min.js"></script>
+
+<!-- Наши файлы -->
+<script src="js/matrix.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
